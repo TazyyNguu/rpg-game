@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+body {
+  background-color: #020205;
+  color: #f8fafc;
+  user-select: none;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  font-family: 'Outfit', 'Inter', sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  max-width: 100% !important;
+  min-height: 100vh !important;
+  display: block !important;
+  text-align: left !important;
+  border-inline: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+/* Glassmorphism Styles */
+.glass-panel {
+  background: rgba(10, 10, 22, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+.glass-panel-light {
+  background: rgba(15, 15, 30, 0.45);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* Parchment / Old Scroll Styling for RPG Vibe */
+.parchment-panel {
+  background: linear-gradient(135deg, #f6f0dd 0%, #edd8b5 100%);
+  color: #3b2c16;
+  border: 4px double #8b6b37;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), inset 0 0 50px rgba(139, 107, 55, 0.25);
+}
+
+.parchment-text {
+  font-family: 'Outfit', serif;
+  color: #2b1f0e;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(10, 10, 20, 0.4);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 215, 0, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 215, 0, 0.65);
+}
+
+/* Custom glow animations for status indicators */
+.glow-gold-text {
+  text-shadow: 0 0 8px rgba(255, 215, 0, 0.7);
+}
+
+.glow-sky-text {
+  text-shadow: 0 0 8px rgba(0, 191, 255, 0.7);
+}
+
+.glow-crimson-text {
+  text-shadow: 0 0 8px rgba(239, 68, 68, 0.7);
+}
+
+.glow-emerald-text {
+  text-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
+}
+
+/* HUD Progress transition */
+.hud-progress {
+  transition: width 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Touch controls overrides */
+.touch-none {
+  touch-action: none;
+}
